@@ -1,0 +1,4490 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4,
+          12.8
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 7.9,
+        "school_km": 8.4,
+        "park_km": 8.0,
+        "lake_km": 11.6,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.42,
+          12.8
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 7.1,
+        "school_km": 7.6,
+        "park_km": 7.0,
+        "lake_km": 9.8,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.44000000000001,
+          12.8
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 7.0,
+        "school_km": 7.3,
+        "park_km": 6.6,
+        "lake_km": 8.1,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.46000000000001,
+          12.8
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udfeb Build School",
+        "priority": "school",
+        "hospital_km": 5.4,
+        "school_km": 7.5,
+        "park_km": 5.6,
+        "lake_km": 6.7,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.48,
+          12.8
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udfeb Build School",
+        "priority": "school",
+        "hospital_km": 3.2,
+        "school_km": 6.3,
+        "park_km": 3.5,
+        "lake_km": 5.8,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5,
+          12.8
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 0.9,
+        "school_km": 5.6,
+        "park_km": 1.8,
+        "lake_km": 5.7,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.52000000000001,
+          12.8
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 1.0,
+        "school_km": 5.6,
+        "park_km": 2.0,
+        "lake_km": 6.5,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.54,
+          12.8
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 3.1,
+        "school_km": 4.4,
+        "park_km": 3.8,
+        "lake_km": 7.0,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.56,
+          12.8
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 2.9,
+        "school_km": 2.3,
+        "park_km": 5.5,
+        "lake_km": 7.2,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.58000000000001,
+          12.8
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 1.5,
+        "school_km": 1.0,
+        "park_km": 4.5,
+        "lake_km": 6.7,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.60000000000001,
+          12.8
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 2.4,
+        "school_km": 2.0,
+        "park_km": 4.4,
+        "lake_km": 6.2,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.62,
+          12.8
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 3.3,
+        "school_km": 2.2,
+        "park_km": 5.4,
+        "lake_km": 6.1,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.64,
+          12.8
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 4.0,
+        "school_km": 2.4,
+        "park_km": 4.8,
+        "lake_km": 6.0,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.66000000000001,
+          12.8
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 2.7,
+        "school_km": 0.8,
+        "park_km": 4.7,
+        "lake_km": 6.5,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.68,
+          12.8
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 1.8,
+        "school_km": 1.5,
+        "park_km": 3.2,
+        "lake_km": 6.4,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7,
+          12.8
+        ]
+      },
+      "properties": {
+        "missing": [
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 0.5,
+        "school_km": 1.9,
+        "park_km": 0.9,
+        "lake_km": 5.2,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.72,
+          12.8
+        ]
+      },
+      "properties": {
+        "missing": [
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 0.9,
+        "school_km": 0.4,
+        "park_km": 1.3,
+        "lake_km": 4.9,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.74000000000001,
+          12.8
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 3.1,
+        "school_km": 2.6,
+        "park_km": 3.5,
+        "lake_km": 5.5,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.76,
+          12.8
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 5.4,
+        "school_km": 4.3,
+        "park_km": 4.0,
+        "lake_km": 6.8,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4,
+          12.82
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 6.0,
+        "school_km": 6.6,
+        "park_km": 6.2,
+        "lake_km": 10.1,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.42,
+          12.82
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 5.0,
+        "school_km": 5.5,
+        "park_km": 4.9,
+        "lake_km": 8.7,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.44000000000001,
+          12.82
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 4.8,
+        "school_km": 5.1,
+        "park_km": 4.4,
+        "lake_km": 6.7,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.46000000000001,
+          12.82
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udfe5 Build Hospital",
+        "priority": "hospital",
+        "hospital_km": 5.6,
+        "school_km": 5.6,
+        "park_km": 4.9,
+        "lake_km": 4.9,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.48,
+          12.82
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udfeb Build School",
+        "priority": "school",
+        "hospital_km": 3.4,
+        "school_km": 4.4,
+        "park_km": 3.3,
+        "lake_km": 3.7,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5,
+          12.82
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 1.3,
+        "school_km": 3.4,
+        "park_km": 1.2,
+        "lake_km": 3.6,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.52000000000001,
+          12.82
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 0.3,
+        "school_km": 3.7,
+        "park_km": 1.5,
+        "lake_km": 4.7,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.54,
+          12.82
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 2.0,
+        "school_km": 2.8,
+        "park_km": 3.6,
+        "lake_km": 4.8,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.56,
+          12.82
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 2.6,
+        "school_km": 2.4,
+        "park_km": 4.0,
+        "lake_km": 5.0,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.58000000000001,
+          12.82
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 0.8,
+        "school_km": 0.3,
+        "park_km": 2.4,
+        "lake_km": 4.8,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.60000000000001,
+          12.82
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 0.5,
+        "school_km": 0.2,
+        "park_km": 2.3,
+        "lake_km": 4.0,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.62,
+          12.82
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 2.0,
+        "school_km": 0.1,
+        "park_km": 3.4,
+        "lake_km": 4.0,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.64,
+          12.82
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 2.5,
+        "school_km": 1.4,
+        "park_km": 2.7,
+        "lake_km": 3.8,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.66000000000001,
+          12.82
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 0.9,
+        "school_km": 0.3,
+        "park_km": 2.5,
+        "lake_km": 4.3,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.68,
+          12.82
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 0.6,
+        "school_km": 0.7,
+        "park_km": 2.2,
+        "lake_km": 4.2,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7,
+          12.82
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 1.3,
+        "school_km": 1.7,
+        "park_km": 2.4,
+        "lake_km": 3.3,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.72,
+          12.82
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.2,
+        "school_km": 1.0,
+        "park_km": 2.6,
+        "lake_km": 2.7,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.74000000000001,
+          12.82
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.7,
+        "school_km": 2.2,
+        "park_km": 4.1,
+        "lake_km": 3.6,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.76,
+          12.82
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udfe5 Build Hospital",
+        "priority": "hospital",
+        "hospital_km": 5.2,
+        "school_km": 2.6,
+        "park_km": 2.1,
+        "lake_km": 5.0,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4,
+          12.84
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 4.5,
+        "school_km": 5.1,
+        "park_km": 4.8,
+        "lake_km": 8.5,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.42,
+          12.84
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 2.9,
+        "school_km": 3.5,
+        "park_km": 3.1,
+        "lake_km": 7.0,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.44000000000001,
+          12.84
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 2.7,
+        "school_km": 2.8,
+        "park_km": 2.2,
+        "lake_km": 5.9,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.46000000000001,
+          12.84
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udfe5 Build Hospital",
+        "priority": "hospital",
+        "hospital_km": 3.9,
+        "school_km": 3.7,
+        "park_km": 3.1,
+        "lake_km": 3.7,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.48,
+          12.84
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park"
+        ],
+        "recommendation": "\ud83c\udfe5 Build Hospital",
+        "priority": "hospital",
+        "hospital_km": 4.5,
+        "school_km": 3.1,
+        "park_km": 3.6,
+        "lake_km": 1.8,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.52000000000001,
+          12.84
+        ]
+      },
+      "properties": {
+        "missing": [
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 2.0,
+        "school_km": 1.9,
+        "park_km": 0.9,
+        "lake_km": 3.3,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.54,
+          12.84
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.5,
+        "school_km": 0.7,
+        "park_km": 3.0,
+        "lake_km": 2.6,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.56,
+          12.84
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.7,
+        "school_km": 2.0,
+        "park_km": 3.4,
+        "lake_km": 2.8,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7,
+          12.84
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.8,
+        "school_km": 0.2,
+        "park_km": 2.7,
+        "lake_km": 2.0,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.72,
+          12.84
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.8,
+        "school_km": 0.6,
+        "park_km": 4.6,
+        "lake_km": 0.5,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.74000000000001,
+          12.84
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "park"
+        ],
+        "recommendation": "\ud83c\udfe5 Build Hospital",
+        "priority": "hospital",
+        "hospital_km": 4.2,
+        "school_km": 0.9,
+        "park_km": 3.9,
+        "lake_km": 2.5,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.76,
+          12.84
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 3.1,
+        "school_km": 0.9,
+        "park_km": 1.8,
+        "lake_km": 3.5,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4,
+          12.860000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 3.7,
+        "school_km": 4.3,
+        "park_km": 4.1,
+        "lake_km": 7.3,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.42,
+          12.860000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 1.5,
+        "school_km": 2.2,
+        "park_km": 1.9,
+        "lake_km": 5.4,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.44000000000001,
+          12.860000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 0.8,
+        "school_km": 0.6,
+        "park_km": 0.0,
+        "lake_km": 3.9,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.46000000000001,
+          12.860000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 3.0,
+        "school_km": 2.5,
+        "park_km": 2.2,
+        "lake_km": 3.4,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.48,
+          12.860000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park"
+        ],
+        "recommendation": "\ud83c\udfe5 Build Hospital",
+        "priority": "hospital",
+        "hospital_km": 4.5,
+        "school_km": 3.1,
+        "park_km": 2.5,
+        "lake_km": 1.6,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5,
+          12.860000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.3,
+        "school_km": 1.3,
+        "park_km": 2.4,
+        "lake_km": 1.4,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.52000000000001,
+          12.860000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.2,
+        "school_km": 1.3,
+        "park_km": 2.2,
+        "lake_km": 1.5,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.56,
+          12.860000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.8,
+        "school_km": 0.3,
+        "park_km": 1.9,
+        "lake_km": 0.9,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.58000000000001,
+          12.860000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.1,
+        "school_km": 0.5,
+        "park_km": 2.7,
+        "lake_km": 0.7,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.60000000000001,
+          12.860000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.2,
+        "school_km": 0.6,
+        "park_km": 1.8,
+        "lake_km": 0.6,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.64,
+          12.860000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.5,
+        "school_km": 0.5,
+        "park_km": 2.4,
+        "lake_km": 1.0,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.68,
+          12.860000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.4,
+        "school_km": 0.3,
+        "park_km": 1.9,
+        "lake_km": 0.9,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7,
+          12.860000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.8,
+        "school_km": 2.2,
+        "park_km": 3.5,
+        "lake_km": 1.6,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.72,
+          12.860000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.9,
+        "school_km": 1.5,
+        "park_km": 4.0,
+        "lake_km": 0.7,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.74000000000001,
+          12.860000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.1,
+        "school_km": 0.6,
+        "park_km": 4.9,
+        "lake_km": 1.9,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.76,
+          12.860000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.1,
+        "school_km": 1.4,
+        "park_km": 3.4,
+        "lake_km": 1.5,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4,
+          12.88
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 3.6,
+        "school_km": 4.0,
+        "park_km": 4.4,
+        "lake_km": 6.5,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.42,
+          12.88
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 2.4,
+        "school_km": 1.8,
+        "park_km": 2.5,
+        "lake_km": 4.4,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5,
+          12.88
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.6,
+        "school_km": 1.6,
+        "park_km": 3.3,
+        "lake_km": 1.8,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.52000000000001,
+          12.88
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.5,
+        "school_km": 2.2,
+        "park_km": 1.9,
+        "lake_km": 1.1,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.56,
+          12.88
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.8,
+        "school_km": 0.4,
+        "park_km": 1.7,
+        "lake_km": 0.3,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.64,
+          12.88
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.2,
+        "school_km": 0.3,
+        "park_km": 2.2,
+        "lake_km": 0.7,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.66000000000001,
+          12.88
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.5,
+        "school_km": 0.2,
+        "park_km": 2.4,
+        "lake_km": 0.2,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.68,
+          12.88
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.3,
+        "school_km": 0.4,
+        "park_km": 2.2,
+        "lake_km": 1.2,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7,
+          12.88
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.9,
+        "school_km": 0.2,
+        "park_km": 1.9,
+        "lake_km": 0.9,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.72,
+          12.88
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.5,
+        "school_km": 0.6,
+        "park_km": 2.0,
+        "lake_km": 1.1,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.74000000000001,
+          12.88
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.3,
+        "school_km": 1.1,
+        "park_km": 3.7,
+        "lake_km": 1.1,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.76,
+          12.88
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.6,
+        "school_km": 1.2,
+        "park_km": 5.5,
+        "lake_km": 0.6,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4,
+          12.9
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 2.2,
+        "school_km": 3.3,
+        "park_km": 5.4,
+        "lake_km": 6.5,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.42,
+          12.9
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 0.8,
+        "school_km": 1.3,
+        "park_km": 3.4,
+        "lake_km": 4.4,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.44000000000001,
+          12.9
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.0,
+        "school_km": 1.5,
+        "park_km": 2.0,
+        "lake_km": 2.3,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.48,
+          12.9
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.0,
+        "school_km": 1.3,
+        "park_km": 2.1,
+        "lake_km": 0.9,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5,
+          12.9
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.4,
+        "school_km": 0.4,
+        "park_km": 2.8,
+        "lake_km": 0.8,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.74000000000001,
+          12.9
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.5,
+        "school_km": 0.7,
+        "park_km": 3.4,
+        "lake_km": 0.6,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.76,
+          12.9
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.6,
+        "school_km": 1.0,
+        "park_km": 3.9,
+        "lake_km": 1.5,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4,
+          12.92
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 2.5,
+        "school_km": 3.4,
+        "park_km": 6.5,
+        "lake_km": 7.2,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.42,
+          12.92
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 1.5,
+        "school_km": 1.7,
+        "park_km": 5.0,
+        "lake_km": 5.4,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.44000000000001,
+          12.92
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.3,
+        "school_km": 1.1,
+        "park_km": 4.0,
+        "lake_km": 3.9,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.46000000000001,
+          12.92
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 2.4,
+        "school_km": 0.2,
+        "park_km": 2.0,
+        "lake_km": 3.1,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.76,
+          12.92
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.2,
+        "school_km": 0.4,
+        "park_km": 2.0,
+        "lake_km": 2.2,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4,
+          12.940000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 4.2,
+        "school_km": 4.8,
+        "park_km": 7.9,
+        "lake_km": 6.6,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.42,
+          12.940000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.2,
+        "school_km": 3.6,
+        "park_km": 5.6,
+        "lake_km": 4.4,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.44000000000001,
+          12.940000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.0,
+        "school_km": 1.4,
+        "park_km": 3.4,
+        "lake_km": 2.4,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.62,
+          12.940000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 0.2,
+        "school_km": 0.1,
+        "park_km": 0.1,
+        "lake_km": 2.9,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.64,
+          12.940000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 1.2,
+        "school_km": 0.8,
+        "park_km": 1.1,
+        "lake_km": 3.7,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.66000000000001,
+          12.940000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.7,
+        "school_km": 1.1,
+        "park_km": 1.8,
+        "lake_km": 2.6,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.72,
+          12.940000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.3,
+        "school_km": 0.5,
+        "park_km": 1.7,
+        "lake_km": 2.4,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.76,
+          12.940000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 1.2,
+        "school_km": 0.9,
+        "park_km": 1.7,
+        "lake_km": 3.3,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4,
+          12.96
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 5.9,
+        "school_km": 4.1,
+        "park_km": 8.2,
+        "lake_km": 5.8,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.42,
+          12.96
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 4.0,
+        "school_km": 2.4,
+        "park_km": 6.1,
+        "lake_km": 3.8,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.44000000000001,
+          12.96
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.6,
+        "school_km": 2.1,
+        "park_km": 4.0,
+        "lake_km": 2.2,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.46000000000001,
+          12.96
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.7,
+        "school_km": 1.6,
+        "park_km": 1.9,
+        "lake_km": 1.0,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.62,
+          12.96
+        ]
+      },
+      "properties": {
+        "missing": [
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 0.5,
+        "school_km": 0.1,
+        "park_km": 0.6,
+        "lake_km": 2.8,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.76,
+          12.96
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.4,
+        "school_km": 0.5,
+        "park_km": 1.8,
+        "lake_km": 1.9,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4,
+          12.98
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 7.1,
+        "school_km": 3.6,
+        "park_km": 8.9,
+        "lake_km": 5.5,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.42,
+          12.98
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 5.6,
+        "school_km": 1.4,
+        "park_km": 6.8,
+        "lake_km": 3.3,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.44000000000001,
+          12.98
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 4.3,
+        "school_km": 0.9,
+        "park_km": 4.8,
+        "lake_km": 1.1,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.46000000000001,
+          12.98
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.1,
+        "school_km": 1.3,
+        "park_km": 3.2,
+        "lake_km": 1.2,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.48,
+          12.98
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.4,
+        "school_km": 0.6,
+        "park_km": 1.8,
+        "lake_km": 2.1,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.54,
+          12.98
+        ]
+      },
+      "properties": {
+        "missing": [
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 0.1,
+        "school_km": 0.4,
+        "park_km": 0.5,
+        "lake_km": 3.6,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.56,
+          12.98
+        ]
+      },
+      "properties": {
+        "missing": [
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 0.2,
+        "school_km": 0.1,
+        "park_km": 0.8,
+        "lake_km": 3.1,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4,
+          13.0
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 8.7,
+        "school_km": 4.4,
+        "park_km": 9.3,
+        "lake_km": 6.1,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.42,
+          13.0
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 6.6,
+        "school_km": 2.9,
+        "park_km": 7.1,
+        "lake_km": 4.2,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.44000000000001,
+          13.0
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 4.6,
+        "school_km": 2.7,
+        "park_km": 4.9,
+        "lake_km": 2.7,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.46000000000001,
+          13.0
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.6,
+        "school_km": 1.1,
+        "park_km": 2.7,
+        "lake_km": 0.7,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.52000000000001,
+          13.0
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 1.1,
+        "school_km": 0.9,
+        "park_km": 1.8,
+        "lake_km": 2.8,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.58000000000001,
+          13.0
+        ]
+      },
+      "properties": {
+        "missing": [
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 0.1,
+        "school_km": 0.6,
+        "park_km": 0.6,
+        "lake_km": 2.9,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.60000000000001,
+          13.0
+        ]
+      },
+      "properties": {
+        "missing": [
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 0.2,
+        "school_km": 0.2,
+        "park_km": 0.3,
+        "lake_km": 2.9,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4,
+          13.020000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 7.4,
+        "school_km": 5.9,
+        "park_km": 9.5,
+        "lake_km": 7.3,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.42,
+          13.020000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 6.1,
+        "school_km": 4.9,
+        "park_km": 7.3,
+        "lake_km": 5.6,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.44000000000001,
+          13.020000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.9,
+        "school_km": 4.1,
+        "park_km": 5.2,
+        "lake_km": 3.7,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.46000000000001,
+          13.020000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.7,
+        "school_km": 2.5,
+        "park_km": 3.3,
+        "lake_km": 1.5,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.48,
+          13.020000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.6,
+        "school_km": 0.9,
+        "park_km": 2.0,
+        "lake_km": 0.7,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5,
+          13.020000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.2,
+        "school_km": 1.0,
+        "park_km": 1.8,
+        "lake_km": 0.9,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.58000000000001,
+          13.020000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 0.7,
+        "school_km": 0.7,
+        "park_km": 0.7,
+        "lake_km": 2.8,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.60000000000001,
+          13.020000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 0.5,
+        "school_km": 0.7,
+        "park_km": 0.6,
+        "lake_km": 2.9,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.72,
+          13.020000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.5,
+        "school_km": 0.5,
+        "park_km": 1.7,
+        "lake_km": 1.3,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4,
+          13.040000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 5.3,
+        "school_km": 5.8,
+        "park_km": 10.2,
+        "lake_km": 8.5,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.42,
+          13.040000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 5.1,
+        "school_km": 6.2,
+        "park_km": 8.2,
+        "lake_km": 6.4,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.44000000000001,
+          13.040000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 4.3,
+        "school_km": 4.7,
+        "park_km": 6.4,
+        "lake_km": 4.4,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.46000000000001,
+          13.040000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.5,
+        "school_km": 2.7,
+        "park_km": 4.8,
+        "lake_km": 2.8,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.48,
+          13.040000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.1,
+        "school_km": 1.3,
+        "park_km": 2.6,
+        "lake_km": 1.8,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.54,
+          13.040000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 1.2,
+        "school_km": 0.5,
+        "park_km": 0.8,
+        "lake_km": 3.2,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.64,
+          13.040000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 0.1,
+        "school_km": 0.2,
+        "park_km": 1.5,
+        "lake_km": 2.9,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7,
+          13.040000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 2.0,
+        "school_km": 1.1,
+        "park_km": 2.5,
+        "lake_km": 3.3,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.72,
+          13.040000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.5,
+        "school_km": 2.3,
+        "park_km": 3.0,
+        "lake_km": 1.4,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.74000000000001,
+          13.040000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.7,
+        "school_km": 0.5,
+        "park_km": 2.2,
+        "lake_km": 0.4,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4,
+          13.06
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.2,
+        "school_km": 3.6,
+        "park_km": 9.7,
+        "lake_km": 7.7,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.42,
+          13.06
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.0,
+        "school_km": 4.2,
+        "park_km": 7.6,
+        "lake_km": 6.0,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.44000000000001,
+          13.06
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 4.2,
+        "school_km": 5.4,
+        "park_km": 5.6,
+        "lake_km": 4.6,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.46000000000001,
+          13.06
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83d\udca7 Restore Water Body",
+        "priority": "lake",
+        "hospital_km": 2.8,
+        "school_km": 3.2,
+        "park_km": 3.9,
+        "lake_km": 3.9,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.48,
+          13.06
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.1,
+        "school_km": 1.2,
+        "park_km": 1.8,
+        "lake_km": 2.1,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.64,
+          13.06
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.4,
+        "school_km": 0.3,
+        "park_km": 2.1,
+        "lake_km": 1.7,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.66000000000001,
+          13.06
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.0,
+        "school_km": 0.9,
+        "park_km": 2.7,
+        "lake_km": 2.4,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.68,
+          13.06
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.0,
+        "school_km": 0.9,
+        "park_km": 3.0,
+        "lake_km": 2.0,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7,
+          13.06
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.1,
+        "school_km": 0.2,
+        "park_km": 4.1,
+        "lake_km": 2.7,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.72,
+          13.06
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.8,
+        "school_km": 2.2,
+        "park_km": 2.6,
+        "lake_km": 0.7,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.76,
+          13.06
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.4,
+        "school_km": 1.5,
+        "park_km": 1.7,
+        "lake_km": 0.9,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4,
+          13.08
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.5,
+        "school_km": 1.4,
+        "park_km": 9.3,
+        "lake_km": 6.8,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.42,
+          13.08
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.0,
+        "school_km": 2.5,
+        "park_km": 7.1,
+        "lake_km": 4.7,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.44000000000001,
+          13.08
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.1,
+        "school_km": 4.6,
+        "park_km": 4.9,
+        "lake_km": 2.8,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.46000000000001,
+          13.08
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park"
+        ],
+        "recommendation": "\ud83c\udfe5 Build Hospital",
+        "priority": "hospital",
+        "hospital_km": 4.1,
+        "school_km": 3.7,
+        "park_km": 2.7,
+        "lake_km": 1.9,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.60000000000001,
+          13.08
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.9,
+        "school_km": 0.6,
+        "park_km": 1.7,
+        "lake_km": 1.9,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.62,
+          13.08
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.7,
+        "school_km": 0.2,
+        "park_km": 2.7,
+        "lake_km": 0.5,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.64,
+          13.08
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.7,
+        "school_km": 0.2,
+        "park_km": 3.4,
+        "lake_km": 0.4,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.66000000000001,
+          13.08
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.6,
+        "school_km": 0.6,
+        "park_km": 4.9,
+        "lake_km": 1.0,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.68,
+          13.08
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 4.1,
+        "school_km": 1.0,
+        "park_km": 5.2,
+        "lake_km": 0.8,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7,
+          13.08
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.6,
+        "school_km": 1.8,
+        "park_km": 5.1,
+        "lake_km": 2.1,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.72,
+          13.08
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.0,
+        "school_km": 1.9,
+        "park_km": 3.1,
+        "lake_km": 1.7,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.74000000000001,
+          13.08
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital"
+        ],
+        "recommendation": "\ud83c\udfe5 Build Hospital",
+        "priority": "hospital",
+        "hospital_km": 3.9,
+        "school_km": 0.9,
+        "park_km": 1.6,
+        "lake_km": 0.6,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.76,
+          13.08
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park"
+        ],
+        "recommendation": "\ud83c\udfeb Build School",
+        "priority": "school",
+        "hospital_km": 2.5,
+        "school_km": 2.8,
+        "park_km": 2.1,
+        "lake_km": 0.9,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4,
+          13.100000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.1,
+        "school_km": 0.8,
+        "park_km": 9.5,
+        "lake_km": 6.5,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.42,
+          13.100000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.8,
+        "school_km": 2.3,
+        "park_km": 7.3,
+        "lake_km": 4.3,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.44000000000001,
+          13.100000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.4,
+        "school_km": 4.4,
+        "park_km": 5.1,
+        "lake_km": 2.1,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.46000000000001,
+          13.100000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park"
+        ],
+        "recommendation": "\ud83c\udfe5 Build Hospital",
+        "priority": "hospital",
+        "hospital_km": 5.4,
+        "school_km": 2.9,
+        "park_km": 3.1,
+        "lake_km": 0.3,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.48,
+          13.100000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital"
+        ],
+        "recommendation": "\ud83c\udfe5 Build Hospital",
+        "priority": "hospital",
+        "hospital_km": 4.0,
+        "school_km": 0.7,
+        "park_km": 1.3,
+        "lake_km": 1.5,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5,
+          13.100000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.1,
+        "school_km": 1.5,
+        "park_km": 1.8,
+        "lake_km": 1.5,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.52000000000001,
+          13.100000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.1,
+        "school_km": 0.9,
+        "park_km": 2.4,
+        "lake_km": 0.3,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.54,
+          13.100000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.2,
+        "school_km": 1.1,
+        "park_km": 2.6,
+        "lake_km": 1.4,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.60000000000001,
+          13.100000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.2,
+        "school_km": 1.1,
+        "park_km": 1.7,
+        "lake_km": 1.7,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.62,
+          13.100000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.7,
+        "school_km": 0.2,
+        "park_km": 3.8,
+        "lake_km": 1.2,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.64,
+          13.100000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 1.2,
+        "school_km": 0.6,
+        "park_km": 5.4,
+        "lake_km": 1.5,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.66000000000001,
+          13.100000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.2,
+        "school_km": 1.2,
+        "park_km": 6.6,
+        "lake_km": 1.5,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.68,
+          13.100000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 4.8,
+        "school_km": 1.9,
+        "park_km": 7.4,
+        "lake_km": 1.4,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7,
+          13.100000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 5.6,
+        "school_km": 3.4,
+        "park_km": 6.2,
+        "lake_km": 2.3,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.72,
+          13.100000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udfe5 Build Hospital",
+        "priority": "hospital",
+        "hospital_km": 5.0,
+        "school_km": 3.5,
+        "park_km": 4.7,
+        "lake_km": 3.7,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.74000000000001,
+          13.100000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park"
+        ],
+        "recommendation": "\ud83c\udfe5 Build Hospital",
+        "priority": "hospital",
+        "hospital_km": 4.2,
+        "school_km": 3.1,
+        "park_km": 3.8,
+        "lake_km": 2.6,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.76,
+          13.100000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udfeb Build School",
+        "priority": "school",
+        "hospital_km": 3.7,
+        "school_km": 4.0,
+        "park_km": 4.0,
+        "lake_km": 2.9,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4,
+          13.120000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 4.1,
+        "school_km": 3.0,
+        "park_km": 10.1,
+        "lake_km": 7.0,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.42,
+          13.120000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.9,
+        "school_km": 3.7,
+        "park_km": 8.1,
+        "lake_km": 5.0,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.44000000000001,
+          13.120000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 4.9,
+        "school_km": 5.3,
+        "park_km": 6.1,
+        "lake_km": 3.3,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.46000000000001,
+          13.120000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 4.0,
+        "school_km": 3.6,
+        "park_km": 4.4,
+        "lake_km": 1.6,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.48,
+          13.120000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.3,
+        "school_km": 2.2,
+        "park_km": 3.3,
+        "lake_km": 1.9,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5,
+          13.120000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.2,
+        "school_km": 1.9,
+        "park_km": 3.6,
+        "lake_km": 3.0,
+        "severity": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.52000000000001,
+          13.120000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.0,
+        "school_km": 0.7,
+        "park_km": 3.2,
+        "lake_km": 0.9,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.60000000000001,
+          13.120000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.9,
+        "school_km": 0.5,
+        "park_km": 1.7,
+        "lake_km": 1.9,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.62,
+          13.120000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.3,
+        "school_km": 0.8,
+        "park_km": 3.7,
+        "lake_km": 0.6,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.64,
+          13.120000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 0.7,
+        "school_km": 0.3,
+        "park_km": 5.9,
+        "lake_km": 1.4,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.66000000000001,
+          13.120000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.7,
+        "school_km": 0.4,
+        "park_km": 8.1,
+        "lake_km": 2.3,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.68,
+          13.120000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.6,
+        "school_km": 1.1,
+        "park_km": 8.8,
+        "lake_km": 2.5,
+        "severity": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7,
+          13.120000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.9,
+        "school_km": 3.3,
+        "park_km": 7.8,
+        "lake_km": 2.4,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.72,
+          13.120000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "hospital",
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 3.4,
+        "school_km": 5.5,
+        "park_km": 6.6,
+        "lake_km": 3.9,
+        "severity": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.74000000000001,
+          13.120000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.0,
+        "school_km": 4.5,
+        "park_km": 5.9,
+        "lake_km": 3.1,
+        "severity": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.76,
+          13.120000000000001
+        ]
+      },
+      "properties": {
+        "missing": [
+          "school",
+          "park",
+          "lake"
+        ],
+        "recommendation": "\ud83c\udf33 Create Park",
+        "priority": "park",
+        "hospital_km": 2.6,
+        "school_km": 4.4,
+        "park_km": 6.1,
+        "lake_km": 3.5,
+        "severity": 3
+      }
+    }
+  ]
+}
